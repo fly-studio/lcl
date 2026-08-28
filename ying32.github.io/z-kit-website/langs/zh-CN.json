@@ -1,0 +1,150 @@
+{
+
+	"footer": {
+		"aboutTitle": "关于",
+		"repositoryTitle": "仓库",
+		"exampleTitle": "示例",
+		"sponsorTitle": "赞助GoVCL"
+	},
+
+	"menubar": {
+		"docTitle": "文档",
+		"exampleTitle": "示例",
+		"screenshot": "屏幕截图",
+		"videoTitle": "视频教程(非官方)",
+		"ide": "UI设计器",
+		"moreTitle": "更多项目",
+		"casesTitle": "开发者案例",
+		"idePlugin":"IDE插件",
+		"usage": "使用方法"
+	},
+
+	"pages": [
+		{
+		    "name": "index",
+		    "isHome": true,
+			"path": "",
+			"markdown": false,
+			"includeFile1": "_home.html",
+
+		    "title": "跨平台的原生Go GUI开发库",
+		    "description": "govcl - 跨平台的原生Go GUI开发库",
+			"title2": "小而巧的跨平台原生GUI库",
+			"version": "当前版本：",
+			"changeLog": "更新日志",
+			"lastUpdated": "上一次更新时间：",
+			"downloadGoVCL": "获取 GoVCL",
+			"preCompiledGUILibrary": "预编译GUI库",
+			"msg1": "因域名快到期了，不想再续费了。到期后将恢复原来的",
+			"description2": "简单易用，一次编写，多个平台编译",
+			"description3": "GoVCL是完全开源的、免费的、跨平台Go语言GUI库。核心绑定自[Lazarus](https://www.lazarus-ide.org/)创建的通用跨平台GUI库[liblcl](https://github.com/ying32/liblcl)",
+			"viewTheGitHub": "查看 GitHub 项目主页",
+			"uidesigner":"简易UI设计器"
+
+	   },
+		{
+			"name": "sponsor",
+			"path": "",
+			"issponsor": true,
+			"markdown": true,
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_sponsor_body.md",
+			"title": "赞助GoVCL",
+			"description": "",
+			"sponsorlist": "赞助名单",
+			"sponsor": "赞助者",
+			"Amount": "金额",
+			"time": "赞助时间",
+			"Sponsorship":"来源",
+			"comment": "附言",
+			"wechatpay": "微信",
+			"alipay": "支付宝",
+			"other": "其他",
+			"thanks": "感谢以上小伙伴的慷慨支持。"
+		},
+		{
+			"name": "changelog",
+			"path": "",
+			"markdown": true,
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_changelog_body.md",
+			"title": "更新日志",
+			"description": "",
+			"nextTitle": "下个版本，dev分支",
+			"lastRelease": "最新发布",
+			"moreInfo": "更早的日志请查看git提交"
+		},
+		{
+			"name": "about",
+			"path": "",
+			"markdown": true,
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_about_body.md",
+			"title": "关于",
+			"description": "about"
+		},
+		{
+			"name": "translate",
+			"path": "",
+			"markdown": true,
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_translate_body.md",
+			"title": "Help me translate",
+			"description": "translate"
+		},
+		{
+			"name": "doc",
+			"path": "",
+			"includeFile1": "_iframe.html",
+			"iframeURL": "https://gitee.com/ying32/govcl/wikis/pages",
+			"title": "文档",
+			"description": "文档"
+		},
+		{
+			"name": "screenshot",
+			"path": "",
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_screenshots_body.md",
+			"title": "屏幕截图",
+			"description": "屏幕截图"
+		},
+		{
+	    	"enabled":false,
+			"name": "ide",
+			"path": "",
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_ide_body.md",
+			"title": "UI设计器",
+			"description": "mini IDE govcl designer",
+			"readme1": "UI设计器不属于GoVCL项目的一部分，仅仅只是我提供给使用者来简化UI的设计，所以没有开源的打算。",
+			"readme2": "你也可以使用Lazarus的UI设计器配合[res2go](https://github.com/ying32/govcl/tree/master/Tools/res2go)来生成UI。",
+			"code": "代码",
+			"design": "设计",
+			"info1": "1、状态：开发中...  ",
+			"info2": "2、发布时间：没有计划",
+			"info3": "3、是否收费：是（收费模式：待定）",
+			"info4": "4、是否跨平台：是",
+			"aboutide": "[更多关于设计器的信息可以在关于中找到](https://z-kit.cc/about.html)"
+		},
+		{
+			"name": "cases",
+			"path": "",
+			"markdown": false,
+			"includeFile1": "_cases_body.html",
+			"title": "开发者案例",
+			"description": "cases",
+			"gosee": "前去看看"
+
+		},
+		{
+			"name": "ideplugin",
+			"path": "",
+			"markdown": true,
+			"includeFile1": "_markdown.html",
+			"includeMdFile": "_ideplugin_body.md",
+			"title": "Lazarus IDE插件",
+			"description": "Lazarus IDE插件",
+			"readme":"做这个插件的初衷是因为自己做独立的设计器感觉太费精力（独立设计器基本完工），太累了，索性抛弃了自己的设计器。"
+		}
+	]
+}

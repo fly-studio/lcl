@@ -1,0 +1,172 @@
+{
+  "ast_file_name": "./liblcl.json",
+  "languages": [
+    {
+      "enabled": false,
+      "name": "Nim",
+      "type_dict": {
+        "i32": "int32",
+        "u32": "uint32",
+        "string": "cstring",
+        "i16":"int16",
+        "u16": "uint16",
+        "u8": "uint8",
+        "i8": "int8",
+        "usize": "uint",
+        "isize":"int",
+        "u64":"uint64",
+        "i64": "int64",
+        "f32": "float32",
+        "f64": "float64",
+        "PPoint": "var TPoint",
+        "datetime": "uint32"
+      },
+      "keyword_dict": {
+        "ptr": "valPtr",
+        "_UnusedMsg":"unusedMsg"
+      },
+      "files": [
+        {
+          "template_file_name": "./nim/tpl/liblcl-template.nim",
+          "save_file_name": "J:\\NimLang\\nim_vcl\\src\\lclapi.nim",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./nim/tpl/types-template.nim",
+          "save_file_name": "J:\\NimLang\\nim_vcl\\src\\types.nim",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./nim/tpl/vcl-template.nim",
+          "save_file_name": "J:\\NimLang\\nim_vcl\\src\\vcl.nim",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./nim/tpl/fns-template.nim",
+          "save_file_name": "J:\\NimLang\\nim_vcl\\src\\fns.nim",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./nim/tpl/messages-template.nim",
+          "save_file_name": "J:\\NimLang\\nim_vcl\\src\\messages.nim",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "enabled": true,
+      "name": "c/c++",
+      "line_break": "\r\n",
+      "type_dict": {
+        "i32": "int32_t",
+        "u32": "uint32_t",
+        "string": "char*",
+        "i16":"int16_t",
+        "u16": "uint16_t",
+        "u8": "uint8_t",
+        "i8": "int8_t",
+        "usize": "uintptr_t",
+        "isize":"intptr_t",
+        "u64":"uint64_t",
+        "i64": "int64_t",
+        "f32": "float",
+        "f64": "double",
+        "PPoint": "TPoint*",
+        "bool": "BOOL",
+        "pointer": "void*",
+        "datetime": "uint32_t"
+      },
+      "keyword_dict": {},
+      "files": [
+        {
+          "template_file_name": "./c/tpl/liblcl-template.h",
+          "save_file_name": "./c/liblcl.h",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "name": "Rust",
+      "line_break": "",
+      "type_dict": {
+        "string": "*const c_char",
+        "string2": "&str",
+        "PPoint": "*mut TPoint",
+        "pointer": "usize",
+        "datetime": "u32",
+        "int": "isize"
+      },
+      "keyword_dict": {},
+      "files": [
+        {
+          "template_file_name": "./rust/tpl/liblcl-template.tpl",
+          "save_file_name": "J:\\RustLang\\rust-vcl\\src\\lclapi.rs",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./rust/tpl/types-template.tpl",
+          "save_file_name": "J:\\RustLang\\rust-vcl\\src\\types.rs",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./rust/tpl/vcl-template.tpl",
+          "save_file_name": "J:\\RustLang\\rust-vcl\\src\\vcl.rs",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./rust/tpl/fns-template.tpl",
+          "save_file_name": "J:\\RustLang\\rust-vcl\\src\\fns.rs",
+          "enabled": true
+        },
+        {
+          "template_file_name": "./rust/tpl/messages-template.tpl",
+          "save_file_name": "J:\\RustLang\\rust-vcl\\src\\messages.rs",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "name": "FASM",
+      "line_break": "\r\n",
+      "type_dict": {},
+      "keyword_dict": {},
+      "files": [
+        {
+          "template_file_name": "./fasm/tpl/liblcl-template.def",
+          "save_file_name": "./fasm/liblcl.def",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "name": "MASM",
+      "line_break": "\r\n",
+      "type_dict": {},
+      "keyword_dict": {},
+      "files": [
+        {
+          "template_file_name": "./masm/tpl/liblcl-template.inc",
+          "save_file_name": "./masm/liblcl.inc",
+          "enabled": true
+        }
+      ]
+    },
+    {
+      "enabled": false,
+      "name": "implib",
+      "line_break": "",
+      "type_dict": {},
+      "keyword_dict": {},
+      "files": [
+        {
+          "template_file_name": "./implib/tpl/liblcl-template.xml",
+          "save_file_name": "./implib/liblcl.xml",
+          "enabled": true
+        }
+      ]
+    }
+  ]
+}
